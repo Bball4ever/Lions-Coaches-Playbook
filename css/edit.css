@@ -1,0 +1,33 @@
+/* Editor only. */
+.top-right{display:flex; flex-wrap:wrap; align-items:center; gap:8px}
+a.btn{text-decoration:none; display:inline-block}
+.file-bar{display:flex; flex-wrap:wrap; align-items:center; gap:6px}
+.file-tip{margin-left:4px}
+.confirm{display:grid; gap:10px; padding:12px 14px; border:1px solid var(--accent); border-radius:10px; background:var(--accent-soft); max-width:80ch}
+.confirm p{margin:0; font-weight:500}
+.confirm-actions{display:flex; flex-wrap:wrap; gap:8px}
+
+/* plays scroll sideways above the board on narrow screens */
+@media (max-width:899px){
+  .play-list{flex-direction:row; overflow-x:auto; padding-bottom:4px; scroll-snap-type:x proximity}
+  .play-list li{flex:0 0 auto; max-width:230px; scroll-snap-align:start}
+  .play-item{border-color:var(--rule); background:var(--raise)}
+}
+
+/* auto-publish */
+button.status{font-family:var(--body); cursor:pointer}
+button.status:hover{border-color:var(--muted)}
+.status[data-kind="off"] .dot{background:var(--muted)}
+.status[data-kind="waiting"] .dot,.status[data-kind="publishing"] .dot{background:var(--warn)}
+.status[data-kind="published"] .dot{background:var(--ok)}
+.status[data-kind="conflict"] .dot,.status[data-kind="failed"] .dot{background:var(--accent)}
+.status[data-kind="conflict"],.status[data-kind="failed"]{color:var(--ink); border-color:var(--accent)}
+.pub-panel{border-color:var(--rule); background:var(--panel)}
+.pub-panel h3{font-size:20px}
+.pub-body{display:grid; gap:10px}
+.pub-body p{margin:0; font-weight:400}
+.pub-steps{margin:0; padding-left:22px; display:grid; gap:4px}
+.pub-steps a{color:var(--accent); font-weight:600}
+.key-row{display:flex; flex-wrap:wrap; gap:8px}
+.key-row input{flex:1 1 240px; font:500 15px/1.35 var(--body); color:var(--ink); background:var(--raise); border:1px solid var(--rule); border-radius:8px; padding:8px 10px; min-width:0}
+.pub-msg{color:var(--accent); font-weight:600!important}
