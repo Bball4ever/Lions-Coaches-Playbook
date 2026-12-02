@@ -1,7 +1,7 @@
 {
  "format": "playbook-board",
  "version": 1,
- "exportedAt": "2026-12-02T16:59:03.688Z",
+ "exportedAt": "2026-12-02T16:59:57.041Z",
  "plays": [
   {
    "id": "pmx6b6xr9gh3y",
@@ -480,8 +480,9 @@
     "Frame 1: 1 dribbles from the top of the key to the right mid-post. 2 cuts from the right wing to the right corner. 4 cuts from the right corner to the left corner. 5 cuts from the left corner to the left wing. 3 cuts from the left wing to the top of the key.",
     "Frame 2: 1 passes to 2 (the right corner).",
     "Frame 3: 1 cuts from the right mid-post to the right wing.",
-    "Frame 4: 2 dribbles from the right corner to the right block.",
-    "Frame 5: Nothing drawn yet."
+    "Frame 4: 2 dribbles from the right corner to the right block. 1 cuts from the right wing to the right corner. 3 cuts from the top of the key to the right wing. 5 cuts from the left wing to under the basket. 4 cuts from the left corner to the left wing.",
+    "Frame 5: 5 cuts from under the basket to the left corner. 2 passes to 3 (the right wing).",
+    "Frame 6: 4 cuts from the left wing to the top of the key. 5 cuts from the left corner to the left wing. 2 cuts from the right block to the left corner."
    ],
    "setup": {
     "ball": "1",
@@ -657,16 +658,179 @@
        ],
        "player": "2",
        "type": "dribble"
+      },
+      {
+       "path": [
+        [
+         40.5,
+         20.4
+        ],
+        [
+         44.9,
+         10.6
+        ],
+        [
+         47.4,
+         2.4
+        ]
+       ],
+       "player": "1",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         26.5,
+         28.3
+        ],
+        [
+         34.9,
+         24.6
+        ],
+        [
+         41.1,
+         20.7
+        ]
+       ],
+       "player": "3",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         6.6,
+         18.7
+        ],
+        [
+         9.1,
+         16.4
+        ],
+        [
+         22.6,
+         8.2
+        ]
+       ],
+       "player": "5",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         2.6,
+         2.9
+        ],
+        [
+         3.7,
+         9.4
+        ],
+        [
+         6.7,
+         19.8
+        ]
+       ],
+       "player": "4",
+       "type": "cut"
       }
      ],
      "note": ""
     },
     {
-     "actions": [],
+     "actions": [
+      {
+       "path": [
+        [
+         22.6,
+         8.2
+        ],
+        [
+         10.2,
+         6
+        ],
+        [
+         2.6,
+         3.1
+        ]
+       ],
+       "player": "5",
+       "type": "cut"
+      },
+      {
+       "player": "2",
+       "to": "3",
+       "type": "pass"
+      }
+     ],
+     "note": ""
+    },
+    {
+     "actions": [
+      {
+       "path": [
+        [
+         6.7,
+         19.8
+        ],
+        [
+         9.4,
+         22.8
+        ],
+        [
+         15.6,
+         27.4
+        ],
+        [
+         20.5,
+         29
+        ],
+        [
+         24.7,
+         28.6
+        ]
+       ],
+       "player": "4",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         2.6,
+         3.1
+        ],
+        [
+         3.9,
+         17.6
+        ],
+        [
+         7.7,
+         21
+        ]
+       ],
+       "player": "5",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         32.4,
+         1.5
+        ],
+        [
+         3.2,
+         3.7
+        ],
+        [
+         1.7,
+         3.2
+        ]
+       ],
+       "player": "2",
+       "type": "cut"
+      }
+     ],
      "note": ""
     }
    ],
-   "updatedAt": "2026-12-02T16:58:57.279Z"
+   "updatedAt": "2026-12-02T16:59:50.633Z"
   }
  ]
 }
