@@ -1,7 +1,7 @@
 {
  "format": "playbook-board",
  "version": 1,
- "exportedAt": "2026-12-02T18:54:44.318Z",
+ "exportedAt": "2026-12-02T18:55:13.622Z",
  "plays": [
   {
    "id": "pmx6b6xr9gh3y",
@@ -1024,7 +1024,8 @@
    "note": "",
    "readout": [
     "Setup: 5 out set. 1 at the top of the key with the ball, 2 at the right wing, 3 at the left wing, 4 at the right corner, 5 at the left corner.",
-    "Frame 1: 1 dribbles from the top of the key to the right mid-range."
+    "Frame 1: 1 dribbles from the top of the key to the right mid-range. 4 cuts from the right corner to the left corner. 2 cuts from the right wing to the right corner. 5 cuts from the left corner to the left wing. 3 cuts from the left wing to the top of the key.",
+    "Frame 2: Nothing drawn yet."
    ],
    "setup": {
     "ball": "1",
@@ -1072,12 +1073,100 @@
        ],
        "player": "1",
        "type": "dribble"
+      },
+      {
+       "path": [
+        [
+         46,
+         3
+        ],
+        [
+         3.4,
+         3.1
+        ]
+       ],
+       "player": "4",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         43,
+         17
+        ],
+        [
+         45.1,
+         15.1
+        ],
+        [
+         45.8,
+         13.1
+        ],
+        [
+         46.5,
+         3.3
+        ]
+       ],
+       "player": "2",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         4,
+         3
+        ],
+        [
+         3,
+         7.9
+        ],
+        [
+         3.5,
+         14.5
+        ],
+        [
+         9,
+         18.1
+        ]
+       ],
+       "player": "5",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         7,
+         17
+        ],
+        [
+         10.5,
+         23.3
+        ],
+        [
+         15,
+         27.4
+        ],
+        [
+         18.8,
+         28.6
+        ],
+        [
+         26.2,
+         28.3
+        ]
+       ],
+       "player": "3",
+       "type": "cut"
       }
      ],
      "note": ""
+    },
+    {
+     "actions": [],
+     "note": ""
     }
    ],
-   "updatedAt": "2026-12-02T18:54:37.907Z"
+   "updatedAt": "2026-12-02T18:55:07.215Z"
   }
  ]
 }
