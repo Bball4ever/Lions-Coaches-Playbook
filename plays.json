@@ -1,7 +1,7 @@
 {
  "format": "playbook-board",
  "version": 1,
- "exportedAt": "2026-12-02T18:56:09.492Z",
+ "exportedAt": "2026-12-02T18:56:18.770Z",
  "plays": [
   {
    "id": "pmx6b6xr9gh3y",
@@ -1028,7 +1028,8 @@
     "Frame 2: 1 passes to 2 (the right corner).",
     "Frame 3: 3 cuts from the top of the key to the right wing. 5 cuts from the left wing to the top of the key. 4 cuts from the left corner to the left wing. 1 cuts from the right mid-range to the left corner.",
     "Frame 4: 2 dribbles from the right corner to the right block. 3 cuts from the right wing to the right corner. 5 cuts from the top of the key to the right wing. 4 cuts from the left wing to under the basket. 1 cuts from the left corner to the left wing.",
-    "Frame 5: Nothing drawn yet."
+    "Frame 5: 2 passes to 3 (the right corner).",
+    "Frame 6: 1 cuts from the left wing to the top of the key."
    ],
    "setup": {
     "ball": "1",
@@ -1351,11 +1352,40 @@
      "note": ""
     },
     {
-     "actions": [],
+     "actions": [
+      {
+       "player": "2",
+       "to": "3",
+       "type": "pass"
+      }
+     ],
+     "note": ""
+    },
+    {
+     "actions": [
+      {
+       "path": [
+        [
+         7.4,
+         19.7
+        ],
+        [
+         20.4,
+         26.7
+        ],
+        [
+         24.3,
+         27.7
+        ]
+       ],
+       "player": "1",
+       "type": "cut"
+      }
+     ],
      "note": ""
     }
    ],
-   "updatedAt": "2026-12-02T18:56:03.085Z"
+   "updatedAt": "2026-12-02T18:56:18.680Z"
   }
  ]
 }
