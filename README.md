@@ -19,6 +19,10 @@ The **Share** button on the coaches' view shows the link with a QR code to scan.
 
 ## Updating plays
 
+### Changing the order
+
+In the editor, drag plays up or down in the list on the left. On a phone, drag a play by its ⋮⋮ grip. The coaches' view shows plays in that order within each type, and the order saves and publishes like any other change. New plays start at the end of the list.
+
 ### Auto-publish (recommended)
 
 Auto-publish here needs **its own GitHub key for this repo** (Lions-Coaches-Playbook). The key you made for the team site won't work here, and this editor never sees it: the two editors keep their plays and keys apart in the browser, even though both sites are on bball4ever.github.io.
