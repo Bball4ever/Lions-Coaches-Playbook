@@ -1,7 +1,7 @@
 {
  "format": "playbook-board",
  "version": 1,
- "exportedAt": "2026-12-02T18:55:49.422Z",
+ "exportedAt": "2026-12-02T18:56:09.492Z",
  "plays": [
   {
    "id": "pmx6b6xr9gh3y",
@@ -1027,7 +1027,7 @@
     "Frame 1: 1 dribbles from the top of the key to the right mid-range. 4 cuts from the right corner to the left corner. 2 cuts from the right wing to the right corner. 5 cuts from the left corner to the left wing. 3 cuts from the left wing to the top of the key.",
     "Frame 2: 1 passes to 2 (the right corner).",
     "Frame 3: 3 cuts from the top of the key to the right wing. 5 cuts from the left wing to the top of the key. 4 cuts from the left corner to the left wing. 1 cuts from the right mid-range to the left corner.",
-    "Frame 4: 2 dribbles from the right corner to the right block.",
+    "Frame 4: 2 dribbles from the right corner to the right block. 3 cuts from the right wing to the right corner. 5 cuts from the top of the key to the right wing. 4 cuts from the left wing to under the basket. 1 cuts from the left corner to the left wing.",
     "Frame 5: Nothing drawn yet."
    ],
    "setup": {
@@ -1274,6 +1274,78 @@
        ],
        "player": "2",
        "type": "dribble"
+      },
+      {
+       "path": [
+        [
+         41.4,
+         21.8
+        ],
+        [
+         46.3,
+         7.9
+        ],
+        [
+         47.1,
+         2.9
+        ]
+       ],
+       "player": "3",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         26.8,
+         28.5
+        ],
+        [
+         36.8,
+         25.2
+        ],
+        [
+         41.7,
+         22.3
+        ]
+       ],
+       "player": "5",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         7.6,
+         20
+        ],
+        [
+         18.8,
+         13.4
+        ],
+        [
+         24.6,
+         7.8
+        ]
+       ],
+       "player": "4",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         2.2,
+         3
+        ],
+        [
+         5.1,
+         15
+        ],
+        [
+         7.4,
+         19.7
+        ]
+       ],
+       "player": "1",
+       "type": "cut"
       }
      ],
      "note": ""
@@ -1283,7 +1355,7 @@
      "note": ""
     }
    ],
-   "updatedAt": "2026-12-02T18:55:43.013Z"
+   "updatedAt": "2026-12-02T18:56:03.085Z"
   }
  ]
 }
