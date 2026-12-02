@@ -1,7 +1,7 @@
 {
  "format": "playbook-board",
  "version": 1,
- "exportedAt": "2026-12-02T17:00:13.821Z",
+ "exportedAt": "2026-12-02T17:00:23.070Z",
  "plays": [
   {
    "id": "pmx6b6xr9gh3y",
@@ -841,7 +841,8 @@
    "note": "",
    "readout": [
     "Setup: 5 out set. 1 at the top of the key with the ball, 2 at the right wing, 3 at the left wing, 4 at the right corner, 5 at the left corner.",
-    "Frame 1: Nothing drawn yet."
+    "Frame 1: 1 dribbles from the top of the key and 3 comes from the left wing to meet 1. 1 hands off to 3 at the left wing.",
+    "Frame 2: Nothing drawn yet."
    ],
    "setup": {
     "ball": "1",
@@ -871,11 +872,45 @@
    },
    "steps": [
     {
+     "actions": [
+      {
+       "meet": [
+        [
+         7,
+         17
+        ],
+        [
+         8.4,
+         20
+        ]
+       ],
+       "path": [
+        [
+         25,
+         28
+        ],
+        [
+         15.9,
+         26
+        ],
+        [
+         11.3,
+         22.1
+        ]
+       ],
+       "player": "1",
+       "to": "3",
+       "type": "handoff"
+      }
+     ],
+     "note": ""
+    },
+    {
      "actions": [],
      "note": ""
     }
    ],
-   "updatedAt": "2026-12-02T17:00:07.413Z"
+   "updatedAt": "2026-12-02T17:00:16.666Z"
   }
  ]
 }
