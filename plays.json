@@ -1,7 +1,7 @@
 {
  "format": "playbook-board",
  "version": 1,
- "exportedAt": "2026-12-02T16:56:07.855Z",
+ "exportedAt": "2026-12-02T16:56:46.641Z",
  "plays": [
   {
    "id": "pmx6b6xr9gh3y",
@@ -16,7 +16,11 @@
     "Frame 2: 1 cuts from the top of the key to under the basket.",
     "Frame 3: 3 cuts from the left wing to the top of the key. 5 cuts from the left corner to the left wing. 1 cuts from under the basket to the left corner.",
     "Frame 4: 2 passes to 4 (the right corner).",
-    "Frame 5: 2 cuts from the right wing to under the basket."
+    "Frame 5: 2 cuts from the right wing to under the basket.",
+    "Frame 6: 3 cuts from the top of the key to the right wing. 5 cuts from the left wing to the top of the key. 1 cuts from the left corner to the left wing. 2 cuts from under the basket to the left corner.",
+    "Frame 7: 4 passes to 3 (the right wing).",
+    "Frame 8: 4 cuts from the right corner to under the basket.",
+    "Frame 9: 4 cuts from under the basket to the right corner."
    ],
    "setup": {
     "ball": "1",
@@ -173,9 +177,142 @@
       }
      ],
      "note": ""
+    },
+    {
+     "actions": [
+      {
+       "path": [
+        [
+         24.3,
+         26.9
+        ],
+        [
+         31.9,
+         25.1
+        ],
+        [
+         42.8,
+         20.2
+        ]
+       ],
+       "player": "3",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         6.3,
+         17.7
+        ],
+        [
+         18.6,
+         25.9
+        ],
+        [
+         25.2,
+         27.1
+        ]
+       ],
+       "player": "5",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         3.4,
+         3.8
+        ],
+        [
+         3.2,
+         7.1
+        ],
+        [
+         4.1,
+         12.2
+        ],
+        [
+         5.2,
+         16.8
+        ],
+        [
+         6.8,
+         19.5
+        ]
+       ],
+       "player": "1",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         25.1,
+         5.6
+        ],
+        [
+         6.6,
+         3.7
+        ],
+        [
+         2.6,
+         3.9
+        ]
+       ],
+       "player": "2",
+       "type": "cut"
+      }
+     ],
+     "note": ""
+    },
+    {
+     "actions": [
+      {
+       "player": "4",
+       "to": "3",
+       "type": "pass"
+      }
+     ],
+     "note": ""
+    },
+    {
+     "actions": [
+      {
+       "path": [
+        [
+         46,
+         3
+        ],
+        [
+         27,
+         4.4
+        ]
+       ],
+       "player": "4",
+       "type": "cut"
+      }
+     ],
+     "note": ""
+    },
+    {
+     "actions": [
+      {
+       "path": [
+        [
+         27,
+         4.4
+        ],
+        [
+         46.8,
+         3.6
+        ]
+       ],
+       "player": "4",
+       "type": "cut"
+      }
+     ],
+     "note": ""
     }
    ],
-   "updatedAt": "2026-12-02T16:56:07.642Z"
+   "updatedAt": "2026-12-02T16:56:40.236Z"
   }
  ]
 }
