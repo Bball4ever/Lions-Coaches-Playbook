@@ -1,7 +1,7 @@
 {
  "format": "playbook-board",
  "version": 1,
- "exportedAt": "2026-12-02T19:19:35.333Z",
+ "exportedAt": "2026-12-02T19:19:48.497Z",
  "plays": [
   {
    "id": "pmx6b6xr9gh3y",
@@ -1580,7 +1580,7 @@
     "Frame 1: 2 goes from the right wing to set a screen at the high post.",
     "Frame 2: 1 dribbles from the top of the key to the right slot. 2 cuts from the high post to the right mid-post.",
     "Frame 3: 1 passes to 2 (the right mid-post).",
-    "Frame 4: 4 goes from the right corner to set a screen at the right mid-range."
+    "Frame 4: 4 goes from the right corner to set a screen at the right mid-range. 1 cuts from the right slot to the right corner."
    ],
    "setup": {
     "ball": "1",
@@ -1698,12 +1698,34 @@
        ],
        "player": "4",
        "type": "screen"
+      },
+      {
+       "path": [
+        [
+         37.5,
+         23.3
+        ],
+        [
+         41.6,
+         19.2
+        ],
+        [
+         44.7,
+         14.4
+        ],
+        [
+         46.8,
+         3.7
+        ]
+       ],
+       "player": "1",
+       "type": "cut"
       }
      ],
      "note": ""
     }
    ],
-   "updatedAt": "2026-12-02T19:19:28.920Z"
+   "updatedAt": "2026-12-02T19:19:42.086Z"
   }
  ]
 }
