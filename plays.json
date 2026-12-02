@@ -1,7 +1,7 @@
 {
  "format": "playbook-board",
  "version": 1,
- "exportedAt": "2026-12-02T16:59:57.041Z",
+ "exportedAt": "2026-12-02T17:00:13.821Z",
  "plays": [
   {
    "id": "pmx6b6xr9gh3y",
@@ -831,6 +831,51 @@
     }
    ],
    "updatedAt": "2026-12-02T16:59:50.633Z"
+  },
+  {
+   "id": "pmx6dfr78d6hr",
+   "court": "half",
+   "createdAt": "2026-12-02T16:59:54.356Z",
+   "kind": "Man offense",
+   "name": "Read and React offense; handoff",
+   "note": "",
+   "readout": [
+    "Setup: 5 out set. 1 at the top of the key with the ball, 2 at the right wing, 3 at the left wing, 4 at the right corner, 5 at the left corner.",
+    "Frame 1: Nothing drawn yet."
+   ],
+   "setup": {
+    "ball": "1",
+    "players": {
+     "1": [
+      25,
+      28
+     ],
+     "2": [
+      43,
+      17
+     ],
+     "3": [
+      7,
+      17
+     ],
+     "4": [
+      46,
+      3
+     ],
+     "5": [
+      4,
+      3
+     ]
+    },
+    "preset": "5 out"
+   },
+   "steps": [
+    {
+     "actions": [],
+     "note": ""
+    }
+   ],
+   "updatedAt": "2026-12-02T17:00:07.413Z"
   }
  ]
 }
