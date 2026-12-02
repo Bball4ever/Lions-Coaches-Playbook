@@ -1,7 +1,7 @@
 {
  "format": "playbook-board",
  "version": 1,
- "exportedAt": "2026-12-02T16:58:11.272Z",
+ "exportedAt": "2026-12-02T16:58:44.906Z",
  "plays": [
   {
    "id": "pmx6b6xr9gh3y",
@@ -477,7 +477,8 @@
    "note": "",
    "readout": [
     "Setup: 5 out set. 1 at the top of the key with the ball, 2 at the right wing, 3 at the left wing, 4 at the right corner, 5 at the left corner.",
-    "Frame 1: Nothing drawn yet."
+    "Frame 1: 1 dribbles from the top of the key to the right mid-post. 2 cuts from the right wing to the right corner. 4 cuts from the right corner to the left corner. 5 cuts from the left corner to the left wing. 3 cuts from the left wing to the top of the key.",
+    "Frame 2: 1 passes to 2 (the right corner)."
    ],
    "setup": {
     "ball": "1",
@@ -507,11 +508,120 @@
    },
    "steps": [
     {
-     "actions": [],
+     "actions": [
+      {
+       "path": [
+        [
+         25,
+         28
+        ],
+        [
+         32.5,
+         16
+        ]
+       ],
+       "player": "1",
+       "type": "dribble"
+      },
+      {
+       "path": [
+        [
+         43,
+         17
+        ],
+        [
+         47.5,
+         1.2
+        ]
+       ],
+       "player": "2",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         46,
+         3
+        ],
+        [
+         33.2,
+         3.9
+        ],
+        [
+         13.3,
+         2.3
+        ],
+        [
+         2.6,
+         2.9
+        ]
+       ],
+       "player": "4",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         4,
+         3
+        ],
+        [
+         4.4,
+         13.5
+        ],
+        [
+         6.6,
+         18.7
+        ]
+       ],
+       "player": "5",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         7,
+         17
+        ],
+        [
+         7.2,
+         18.6
+        ],
+        [
+         10.5,
+         23
+        ],
+        [
+         15.2,
+         26.7
+        ],
+        [
+         18.7,
+         27.9
+        ],
+        [
+         26.5,
+         28.3
+        ]
+       ],
+       "player": "3",
+       "type": "cut"
+      }
+     ],
+     "note": ""
+    },
+    {
+     "actions": [
+      {
+       "player": "1",
+       "to": "2",
+       "type": "pass"
+      }
+     ],
      "note": ""
     }
    ],
-   "updatedAt": "2026-12-02T16:58:04.867Z"
+   "updatedAt": "2026-12-02T16:58:44.836Z"
   }
  ]
 }
