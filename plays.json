@@ -1,7 +1,7 @@
 {
  "format": "playbook-board",
  "version": 1,
- "exportedAt": "2026-12-02T17:01:55.377Z",
+ "exportedAt": "2026-12-02T17:02:12.458Z",
  "plays": [
   {
    "id": "pmx6b6xr9gh3y",
@@ -841,8 +841,8 @@
    "note": "",
    "readout": [
     "Setup: 5 out set. 1 at the top of the key with the ball, 2 at the right wing, 3 at the left wing, 4 at the right corner, 5 at the left corner.",
-    "Frame 1: 1 dribbles from the top of the key and 3 comes from the left wing to meet 1. 1 hands off to 3 at the left wing.",
-    "Frame 2: 1 cuts from the left slot to the left wing. 3 dribbles from the left wing to the top of the key. 2 goes from the right wing to set a screen at the right corner. 4 cuts from the right corner to the right wing."
+    "Frame 1: 1 dribbles from the top of the key and 3 comes from the left wing to meet 1. 1 hands off to 3 at the left wing. 2 goes from the right wing to set a screen at the right short corner.",
+    "Frame 2: 1 cuts from the left slot to the left wing. 3 dribbles from the left wing to the top of the key. 2 goes from the right short corner to set a screen at the right corner. 4 cuts from the right corner to the right wing."
    ],
    "setup": {
     "ball": "1",
@@ -901,6 +901,20 @@
        "player": "1",
        "to": "3",
        "type": "handoff"
+      },
+      {
+       "path": [
+        [
+         43,
+         17
+        ],
+        [
+         43.1,
+         4.1
+        ]
+       ],
+       "player": "2",
+       "type": "screen"
       }
      ],
      "note": ""
@@ -991,7 +1005,7 @@
      "note": ""
     }
    ],
-   "updatedAt": "2026-12-02T17:01:48.970Z"
+   "updatedAt": "2026-12-02T17:02:06.049Z"
   }
  ]
 }
