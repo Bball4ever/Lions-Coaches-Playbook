@@ -1,7 +1,7 @@
 {
  "format": "playbook-board",
  "version": 1,
- "exportedAt": "2026-12-02T19:06:45.727Z",
+ "exportedAt": "2026-12-02T19:10:10.032Z",
  "plays": [
   {
    "id": "pmx6b6xr9gh3y",
@@ -1454,7 +1454,7 @@
     "Setup: 5 out set. 1 at the top of the key with the ball, 2 at the right wing, 3 at the left wing, 4 at the right corner, 5 at the left corner.",
     "Frame 1: 1 passes to 2 (the right wing).",
     "Frame 2: 1 goes from the top of the key to set a screen at the left mid-range.",
-    "Frame 3: 5 and 1 switch spots (the left corner and the left mid-range). 3 cuts from the left wing to the top of the key."
+    "Frame 3: 3 cuts from the left wing to the top of the key. 1 cuts from the left mid-range to the left wing."
    ],
    "setup": {
     "ball": "1",
@@ -1551,42 +1551,12 @@
       {
        "path": [
         [
-         4,
-         3
-        ],
-        [
-         4.3,
-         10.4
-        ],
-        [
-         6.7,
-         17.9
-        ]
-       ],
-       "player": "5",
-       "type": "cut"
-      },
-      {
-       "path": [
-        [
          10.2,
          16.3
         ],
         [
-         9.5,
-         11.8
-        ],
-        [
-         6.6,
-         4.3
-        ],
-        [
-         4.7,
-         2.7
-        ],
-        [
-         2.9,
-         2.2
+         5.8,
+         16.9
         ]
        ],
        "player": "1",
@@ -1596,7 +1566,7 @@
      "note": ""
     }
    ],
-   "updatedAt": "2026-12-02T19:06:39.324Z"
+   "updatedAt": "2026-12-02T19:10:03.618Z"
   }
  ]
 }
