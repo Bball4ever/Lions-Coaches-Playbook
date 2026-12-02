@@ -1,7 +1,7 @@
 {
  "format": "playbook-board",
  "version": 1,
- "exportedAt": "2026-12-02T16:57:19.346Z",
+ "exportedAt": "2026-12-02T16:57:46.729Z",
  "plays": [
   {
    "id": "pmx6b6xr9gh3y",
@@ -323,7 +323,8 @@
    "note": "",
    "readout": [
     "Setup: 5 out set. 1 at the top of the key with the ball, 2 at the right wing, 3 at the left wing, 4 at the right corner, 5 at the left corner.",
-    "Frame 1: 1 dribbles from the top of the key to the right wing."
+    "Frame 1: 1 dribbles from the top of the key to the right wing. 2 cuts from the right wing to under the basket.",
+    "Frame 2: 3 cuts from the left wing to the top of the key. 5 cuts from the left corner to the left wing. 2 cuts from under the basket to the left corner."
    ],
    "setup": {
     "ball": "1",
@@ -371,12 +372,101 @@
        ],
        "player": "1",
        "type": "dribble"
+      },
+      {
+       "path": [
+        [
+         43,
+         17
+        ],
+        [
+         25,
+         5.9
+        ]
+       ],
+       "player": "2",
+       "type": "cut"
+      }
+     ],
+     "note": ""
+    },
+    {
+     "actions": [
+      {
+       "path": [
+        [
+         7,
+         17
+        ],
+        [
+         12,
+         24
+        ],
+        [
+         14.8,
+         26.1
+        ],
+        [
+         19.6,
+         27.5
+        ],
+        [
+         24.7,
+         27.4
+        ]
+       ],
+       "player": "3",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         4,
+         3
+        ],
+        [
+         3.4,
+         2.7
+        ],
+        [
+         2.8,
+         6.5
+        ],
+        [
+         3.7,
+         13.8
+        ],
+        [
+         5,
+         16.3
+        ],
+        [
+         7.5,
+         18.3
+        ]
+       ],
+       "player": "5",
+       "type": "cut"
+      },
+      {
+       "path": [
+        [
+         25,
+         5.9
+        ],
+        [
+         2.8,
+         3.5
+        ]
+       ],
+       "player": "2",
+       "type": "cut"
       }
      ],
      "note": ""
     }
    ],
-   "updatedAt": "2026-12-02T16:57:19.228Z"
+   "updatedAt": "2026-12-02T16:57:40.322Z"
   }
  ]
 }
