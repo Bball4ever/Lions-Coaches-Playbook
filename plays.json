@@ -1,7 +1,7 @@
 {
  "format": "playbook-board",
  "version": 1,
- "exportedAt": "2026-12-04T14:29:10.855Z",
+ "exportedAt": "2026-12-04T14:34:11.769Z",
  "plays": [
   {
    "id": "pmx6dd5tc6af7",
@@ -1774,46 +1774,46 @@
    "court": "half",
    "createdAt": "2026-12-04T14:29:10.847Z",
    "kind": "Man offense",
-   "name": "4 Out 1 In: Swing, Baseline Screen, Down Screen",
+   "name": "Motion",
    "note": "4 out 1 in continuity. Swing the ball, the corner on the side the ball left runs the baseline off the post's screen to the opposite block, then the wing screens down for the post to come up to the wing and pops to the corner. Every swing resets the same set with new players in each spot. Run 3 times through.",
    "order": 7,
    "readout": [
-    "Setup: 1 at the right wing with the ball, 2 at the left wing, 3 at the left corner, 4 at the right corner, 5 at the right block.",
-    "Frame 1: 1 passes to 2 (the left wing). Note: Time through 1 of 3.",
+    "Setup: 1 at the right slot with the ball, 2 at the left slot, 3 at the left corner, 4 at the right corner, 5 at the right block.",
+    "Frame 1: 1 passes to 2 (the left slot). Note: Time through 1 of 3.",
     "Frame 2: 5 sets a screen at the right block. 4 cuts from the right corner to the left block.",
-    "Frame 3: 1 goes from the right wing to set a screen at the right short corner.",
-    "Frame 4: 5 cuts from the right block to the right wing. 1 cuts from the right short corner to the right corner.",
-    "Frame 5: 2 passes to 5 (the right wing).",
+    "Frame 3: 1 goes from the right slot to set a screen at the right short corner.",
+    "Frame 4: 5 cuts from the right block to the right slot. 1 cuts from the right short corner to the right corner.",
+    "Frame 5: 2 passes to 5 (the right slot).",
     "Frame 6: 4 sets a screen at the left block. 3 cuts from the left corner to the right block.",
-    "Frame 7: 2 goes from the left wing to set a screen at the left short corner.",
-    "Frame 8: 4 cuts from the left block to the left wing. 2 cuts from the left short corner to the left corner.",
-    "Frame 9: 5 passes to 4 (the left wing). Note: Time through 2 of 3.",
+    "Frame 7: 2 goes from the left slot to set a screen at the left short corner.",
+    "Frame 8: 4 cuts from the left block to the left slot. 2 cuts from the left short corner to the left corner.",
+    "Frame 9: 5 passes to 4 (the left slot). Note: Time through 2 of 3.",
     "Frame 10: 3 sets a screen at the right block. 1 cuts from the right corner to the left block.",
-    "Frame 11: 5 goes from the right wing to set a screen at the right short corner.",
-    "Frame 12: 3 cuts from the right block to the right wing. 5 cuts from the right short corner to the right corner.",
-    "Frame 13: 4 passes to 3 (the right wing).",
+    "Frame 11: 5 goes from the right slot to set a screen at the right short corner.",
+    "Frame 12: 3 cuts from the right block to the right slot. 5 cuts from the right short corner to the right corner.",
+    "Frame 13: 4 passes to 3 (the right slot).",
     "Frame 14: 1 sets a screen at the left block. 2 cuts from the left corner to the right block.",
-    "Frame 15: 4 goes from the left wing to set a screen at the left short corner.",
-    "Frame 16: 1 cuts from the left block to the left wing. 4 cuts from the left short corner to the left corner.",
-    "Frame 17: 3 passes to 1 (the left wing). Note: Time through 3 of 3.",
+    "Frame 15: 4 goes from the left slot to set a screen at the left short corner.",
+    "Frame 16: 1 cuts from the left block to the left slot. 4 cuts from the left short corner to the left corner.",
+    "Frame 17: 3 passes to 1 (the left slot). Note: Time through 3 of 3.",
     "Frame 18: 2 sets a screen at the right block. 5 cuts from the right corner to the left block.",
-    "Frame 19: 3 goes from the right wing to set a screen at the right short corner.",
-    "Frame 20: 2 cuts from the right block to the right wing. 3 cuts from the right short corner to the right corner.",
-    "Frame 21: 1 passes to 2 (the right wing).",
+    "Frame 19: 3 goes from the right slot to set a screen at the right short corner.",
+    "Frame 20: 2 cuts from the right block to the right slot. 3 cuts from the right short corner to the right corner.",
+    "Frame 21: 1 passes to 2 (the right slot).",
     "Frame 22: 5 sets a screen at the left block. 4 cuts from the left corner to the right block.",
-    "Frame 23: 1 goes from the left wing to set a screen at the left short corner.",
-    "Frame 24: 5 cuts from the left block to the left wing. 1 cuts from the left short corner to the left corner."
+    "Frame 23: 1 goes from the left slot to set a screen at the left short corner.",
+    "Frame 24: 5 cuts from the left block to the left slot. 1 cuts from the left short corner to the left corner."
    ],
    "setup": {
     "ball": "1",
     "players": {
      "1": [
-      43,
-      17
+      37.5,
+      24
      ],
      "2": [
-      7,
-      17
+      12.5,
+      24
      ],
      "3": [
       3,
@@ -1899,12 +1899,12 @@
       {
        "path": [
         [
-         43,
-         17
+         37.5,
+         24
         ],
         [
-         40,
-         13
+         37,
+         16
         ],
         [
          36,
@@ -1930,16 +1930,16 @@
          9
         ],
         [
-         35,
-         12.5
+         34.5,
+         14
         ],
         [
-         39,
-         15.5
+         36.5,
+         20
         ],
         [
-         43,
-         17
+         37.5,
+         24
         ]
        ],
        "player": "5",
@@ -2034,12 +2034,12 @@
       {
        "path": [
         [
-         7,
-         17
+         12.5,
+         24
         ],
         [
-         10,
-         13
+         13,
+         16
         ],
         [
          14,
@@ -2065,16 +2065,16 @@
          9
         ],
         [
-         15,
-         12.5
+         15.5,
+         14
         ],
         [
-         11,
-         15.5
+         13.5,
+         20
         ],
         [
-         7,
-         17
+         12.5,
+         24
         ]
        ],
        "player": "4",
@@ -2169,12 +2169,12 @@
       {
        "path": [
         [
-         43,
-         17
+         37.5,
+         24
         ],
         [
-         40,
-         13
+         37,
+         16
         ],
         [
          36,
@@ -2200,16 +2200,16 @@
          9
         ],
         [
-         35,
-         12.5
+         34.5,
+         14
         ],
         [
-         39,
-         15.5
+         36.5,
+         20
         ],
         [
-         43,
-         17
+         37.5,
+         24
         ]
        ],
        "player": "3",
@@ -2304,12 +2304,12 @@
       {
        "path": [
         [
-         7,
-         17
+         12.5,
+         24
         ],
         [
-         10,
-         13
+         13,
+         16
         ],
         [
          14,
@@ -2335,16 +2335,16 @@
          9
         ],
         [
-         15,
-         12.5
+         15.5,
+         14
         ],
         [
-         11,
-         15.5
+         13.5,
+         20
         ],
         [
-         7,
-         17
+         12.5,
+         24
         ]
        ],
        "player": "1",
@@ -2439,12 +2439,12 @@
       {
        "path": [
         [
-         43,
-         17
+         37.5,
+         24
         ],
         [
-         40,
-         13
+         37,
+         16
         ],
         [
          36,
@@ -2470,16 +2470,16 @@
          9
         ],
         [
-         35,
-         12.5
+         34.5,
+         14
         ],
         [
-         39,
-         15.5
+         36.5,
+         20
         ],
         [
-         43,
-         17
+         37.5,
+         24
         ]
        ],
        "player": "2",
@@ -2574,12 +2574,12 @@
       {
        "path": [
         [
-         7,
-         17
+         12.5,
+         24
         ],
         [
-         10,
-         13
+         13,
+         16
         ],
         [
          14,
@@ -2605,16 +2605,16 @@
          9
         ],
         [
-         15,
-         12.5
+         15.5,
+         14
         ],
         [
-         11,
-         15.5
+         13.5,
+         20
         ],
         [
-         7,
-         17
+         12.5,
+         24
         ]
        ],
        "player": "5",
@@ -2642,7 +2642,7 @@
      "note": ""
     }
    ],
-   "updatedAt": "2026-12-04T14:29:10.847Z"
+   "updatedAt": "2026-12-04T14:34:11.762Z"
   }
  ]
 }
