@@ -1,7 +1,7 @@
 {
  "format": "playbook-board",
  "version": 1,
- "exportedAt": "2026-12-04T14:51:08.085Z",
+ "exportedAt": "2026-12-04T15:03:33.859Z",
  "plays": [
   {
    "id": "pmx6dd5tc6af7",
@@ -2741,18 +2741,18 @@
     "Frame 1: 1 passes to 2 (the right wing).",
     "Frame 2: 1 goes from the top of the key to set a screen at the left mid-range. Note: After passing, 1 sets an away screen for 3.",
     "Frame 3: 3 cuts from the left wing to the top of the key. 1 cuts from the left mid-range to the left wing.",
-    "Frame 4: 2 dribbles from the right wing to the middle of the lane. 1 cuts from the left wing to the left corner. 5 cuts from the left corner to the right corner. 3 cuts from the top of the key to the left wing. 4 cuts from the right corner to the right wing. Note: Drive middle: everyone rotates left. The left corner runs under the hoop to the opposite corner.",
+    "Frame 4: 2 dribbles from the right wing to the middle of the lane. 1 cuts from the left wing to the left corner. 5 cuts from the left corner to the right corner. 3 cuts from the top of the key to the left wing. 4 cuts from the right corner to the right wing. Note: 2 drives middle: from the right wing into the lane, toward the left. Everyone rotates left. The left corner runs under the hoop to the opposite corner.",
     "Frame 5: 2 passes to 3 (the left wing).",
     "Frame 6: 4 cuts from the right wing to the top of the key. 5 cuts from the right corner to the right wing. 2 cuts from the middle of the lane to the right corner. Note: Fill up the wheel. The driver fills the right corner.",
-    "Frame 7: 3 dribbles from the left wing to the left block. 4 cuts from the top of the key to the left wing. 5 cuts from the right wing to the top of the key. 2 cuts from the right corner to the right wing. Note: Baseline drive: everyone rotates left. The left corner has the option to run under; this time 1 stays.",
+    "Frame 7: 3 dribbles from the left wing to the left block. 4 cuts from the top of the key to the left wing. 5 cuts from the right wing to the top of the key. 2 cuts from the right corner to the right wing. Note: 3 drives baseline: down the left side along the end line toward the rim. Everyone rotates left. The left corner has the option to run under; this time 1 stays.",
     "Frame 8: 3 passes to 2 (the right wing).",
     "Frame 9: 3 cuts from the left block to the right corner. Note: The driver fills the opposite (right) corner.",
     "Frame 10: 2 passes to 3 (the right corner).",
-    "Frame 11: 3 dribbles from the right corner to the right short corner. 4 cuts from the left wing to the middle of the lane. 5 cuts from the top of the key to the right wing. 2 cuts from the right wing to the right corner. Note: Baseline drive: the opposite wing cuts to the middle of the paint, the left corner stays, and the top and right wing rotate one spot right.",
+    "Frame 11: 3 dribbles from the right corner to the right block. 4 cuts from the left wing to the middle of the lane. 5 cuts from the top of the key to the right wing. 2 cuts from the right wing to the right corner. Note: 3 drives baseline: from the corner along the end line toward the rim. The opposite wing cuts to the middle of the paint, the left corner stays, and the top and right wing rotate one spot right.",
     "Frame 12: 3 passes to 2 (the right corner).",
-    "Frame 13: 1 cuts from the left corner to the top of the key. 3 cuts from the right short corner to the left corner. 4 cuts from the middle of the lane to the left wing. Note: Fill: the left corner fills up the wheel to the farthest spot (the top). From the paint, the driver fills the opposite corner and the cutter fills up to the wing.",
+    "Frame 13: 1 cuts from the left corner to the top of the key. 3 cuts from the right block to the left corner. 4 cuts from the middle of the lane to the left wing. Note: Fill: the left corner fills up the wheel to the farthest spot (the top). From the paint, the driver fills the opposite corner and the cutter fills up to the wing.",
     "Frame 14: 2 passes to 5 (the right wing).",
-    "Frame 15: 5 dribbles from the right wing to the middle of the lane. 4 cuts from the left wing to the left corner. 3 cuts from the left corner to the right corner. 1 cuts from the top of the key to the left wing. 2 cuts from the right corner to the right wing. Note: Drive middle: everyone rotates left like before.",
+    "Frame 15: 5 dribbles from the right wing to the middle of the lane. 4 cuts from the left wing to the left corner. 3 cuts from the left corner to the right corner. 1 cuts from the top of the key to the left wing. 2 cuts from the right corner to the right wing. Note: 5 drives middle: from the right wing into the lane, toward the left. Everyone rotates left like before.",
     "Frame 16: 5 passes to 1 (the left wing).",
     "Frame 17: 2 cuts from the right wing to the top of the key. 3 cuts from the right corner to the right wing. 5 cuts from the middle of the lane to the right corner. Note: Fill up the wheel. The driver fills the right corner. Back in the 5 out spots."
    ],
@@ -2878,8 +2878,12 @@
          15.5
         ],
         [
-         32,
-         13.5
+         33,
+         14
+        ],
+        [
+         29.5,
+         13.2
         ],
         [
          27,
@@ -2974,7 +2978,7 @@
        "type": "cut"
       }
      ],
-     "note": "Drive middle: everyone rotates left. The left corner runs under the hoop to the opposite corner."
+     "note": "2 drives middle: from the right wing into the lane, toward the left. Everyone rotates left. The left corner runs under the hoop to the opposite corner."
     },
     {
      "actions": [
@@ -3062,16 +3066,20 @@
          17
         ],
         [
-         10,
+         8.5,
          11
         ],
         [
-         14,
-         7
+         11,
+         6
         ],
         [
-         17,
-         5.5
+         15,
+         3.5
+        ],
+        [
+         20,
+         4.5
         ]
        ],
        "player": "3",
@@ -3140,7 +3148,7 @@
        "type": "cut"
       }
      ],
-     "note": "Baseline drive: everyone rotates left. The left corner has the option to run under; this time 1 stays."
+     "note": "3 drives baseline: down the left side along the end line toward the rim. Everyone rotates left. The left corner has the option to run under; this time 1 stays."
     },
     {
      "actions": [
@@ -3157,16 +3165,16 @@
       {
        "path": [
         [
-         17,
-         5.5
+         20,
+         4.5
         ],
         [
-         22,
-         2.5
+         25,
+         2
         ],
         [
-         30,
-         2.5
+         33,
+         2.2
         ],
         [
          40,
@@ -3202,11 +3210,19 @@
          3
         ],
         [
-         40,
-         3.5
+         41,
+         2.6
         ],
         [
-         34,
+         35,
+         2.8
+        ],
+        [
+         30.5,
+         4
+        ],
+        [
+         28.5,
          5.5
         ]
        ],
@@ -3276,7 +3292,7 @@
        "type": "cut"
       }
      ],
-     "note": "Baseline drive: the opposite wing cuts to the middle of the paint, the left corner stays, and the top and right wing rotate one spot right."
+     "note": "3 drives baseline: from the corner along the end line toward the rim. The opposite wing cuts to the middle of the paint, the left corner stays, and the top and right wing rotate one spot right."
     },
     {
      "actions": [
@@ -3315,15 +3331,15 @@
       {
        "path": [
         [
-         34,
+         28.5,
          5.5
         ],
         [
-         28,
+         24,
          2
         ],
         [
-         18,
+         14,
          2
         ],
         [
@@ -3378,8 +3394,12 @@
          15.5
         ],
         [
-         32,
-         13.5
+         33,
+         14
+        ],
+        [
+         29.5,
+         13.2
         ],
         [
          27,
@@ -3474,7 +3494,7 @@
        "type": "cut"
       }
      ],
-     "note": "Drive middle: everyone rotates left like before."
+     "note": "5 drives middle: from the right wing into the lane, toward the left. Everyone rotates left like before."
     },
     {
      "actions": [
@@ -3554,7 +3574,7 @@
      "note": "Fill up the wheel. The driver fills the right corner. Back in the 5 out spots."
     }
    ],
-   "updatedAt": "2026-12-04T14:51:08.078Z"
+   "updatedAt": "2026-12-04T15:03:33.848Z"
   }
  ]
 }
