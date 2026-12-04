@@ -1,7 +1,7 @@
 {
  "format": "playbook-board",
  "version": 1,
- "exportedAt": "2026-12-04T14:34:11.769Z",
+ "exportedAt": "2026-12-04T14:36:36.905Z",
  "plays": [
   {
    "id": "pmx6dd5tc6af7",
@@ -1782,27 +1782,33 @@
     "Frame 1: 1 passes to 2 (the left slot). Note: Time through 1 of 3.",
     "Frame 2: 5 sets a screen at the right block. 4 cuts from the right corner to the left block.",
     "Frame 3: 1 goes from the right slot to set a screen at the right short corner.",
-    "Frame 4: 5 cuts from the right block to the right slot. 1 cuts from the right short corner to the right corner.",
-    "Frame 5: 2 passes to 5 (the right slot).",
-    "Frame 6: 4 sets a screen at the left block. 3 cuts from the left corner to the right block.",
-    "Frame 7: 2 goes from the left slot to set a screen at the left short corner.",
-    "Frame 8: 4 cuts from the left block to the left slot. 2 cuts from the left short corner to the left corner.",
-    "Frame 9: 5 passes to 4 (the left slot). Note: Time through 2 of 3.",
-    "Frame 10: 3 sets a screen at the right block. 1 cuts from the right corner to the left block.",
-    "Frame 11: 5 goes from the right slot to set a screen at the right short corner.",
-    "Frame 12: 3 cuts from the right block to the right slot. 5 cuts from the right short corner to the right corner.",
-    "Frame 13: 4 passes to 3 (the right slot).",
-    "Frame 14: 1 sets a screen at the left block. 2 cuts from the left corner to the right block.",
-    "Frame 15: 4 goes from the left slot to set a screen at the left short corner.",
-    "Frame 16: 1 cuts from the left block to the left slot. 4 cuts from the left short corner to the left corner.",
-    "Frame 17: 3 passes to 1 (the left slot). Note: Time through 3 of 3.",
-    "Frame 18: 2 sets a screen at the right block. 5 cuts from the right corner to the left block.",
-    "Frame 19: 3 goes from the right slot to set a screen at the right short corner.",
-    "Frame 20: 2 cuts from the right block to the right slot. 3 cuts from the right short corner to the right corner.",
-    "Frame 21: 1 passes to 2 (the right slot).",
-    "Frame 22: 5 sets a screen at the left block. 4 cuts from the left corner to the right block.",
-    "Frame 23: 1 goes from the left slot to set a screen at the left short corner.",
-    "Frame 24: 5 cuts from the left block to the left slot. 1 cuts from the left short corner to the left corner."
+    "Frame 4: 5 cuts from the right block to the right slot.",
+    "Frame 5: 1 cuts from the right short corner to the right corner.",
+    "Frame 6: 2 passes to 5 (the right slot).",
+    "Frame 7: 4 sets a screen at the left block. 3 cuts from the left corner to the right block.",
+    "Frame 8: 2 goes from the left slot to set a screen at the left short corner.",
+    "Frame 9: 4 cuts from the left block to the left slot.",
+    "Frame 10: 2 cuts from the left short corner to the left corner.",
+    "Frame 11: 5 passes to 4 (the left slot). Note: Time through 2 of 3.",
+    "Frame 12: 3 sets a screen at the right block. 1 cuts from the right corner to the left block.",
+    "Frame 13: 5 goes from the right slot to set a screen at the right short corner.",
+    "Frame 14: 3 cuts from the right block to the right slot.",
+    "Frame 15: 5 cuts from the right short corner to the right corner.",
+    "Frame 16: 4 passes to 3 (the right slot).",
+    "Frame 17: 1 sets a screen at the left block. 2 cuts from the left corner to the right block.",
+    "Frame 18: 4 goes from the left slot to set a screen at the left short corner.",
+    "Frame 19: 1 cuts from the left block to the left slot.",
+    "Frame 20: 4 cuts from the left short corner to the left corner.",
+    "Frame 21: 3 passes to 1 (the left slot). Note: Time through 3 of 3.",
+    "Frame 22: 2 sets a screen at the right block. 5 cuts from the right corner to the left block.",
+    "Frame 23: 3 goes from the right slot to set a screen at the right short corner.",
+    "Frame 24: 2 cuts from the right block to the right slot.",
+    "Frame 25: 3 cuts from the right short corner to the right corner.",
+    "Frame 26: 1 passes to 2 (the right slot).",
+    "Frame 27: 5 sets a screen at the left block. 4 cuts from the left corner to the right block.",
+    "Frame 28: 1 goes from the left slot to set a screen at the left short corner.",
+    "Frame 29: 5 cuts from the left block to the left slot.",
+    "Frame 30: 1 cuts from the left short corner to the left corner."
    ],
    "setup": {
     "ball": "1",
@@ -1926,16 +1932,24 @@
          5.5
         ],
         [
-         33,
-         9
+         35.5,
+         4.8
         ],
         [
-         34.5,
-         14
+         39,
+         6
         ],
         [
-         36.5,
-         20
+         40.8,
+         9.5
+        ],
+        [
+         40.3,
+         15
+        ],
+        [
+         38.5,
+         20.5
         ],
         [
          37.5,
@@ -1944,7 +1958,12 @@
        ],
        "player": "5",
        "type": "cut"
-      },
+      }
+     ],
+     "note": ""
+    },
+    {
+     "actions": [
       {
        "path": [
         [
@@ -2061,16 +2080,24 @@
          5.5
         ],
         [
-         17,
-         9
+         14.5,
+         4.8
         ],
         [
-         15.5,
-         14
+         11,
+         6
         ],
         [
-         13.5,
-         20
+         9.200000000000003,
+         9.5
+        ],
+        [
+         9.700000000000003,
+         15
+        ],
+        [
+         11.5,
+         20.5
         ],
         [
          12.5,
@@ -2079,7 +2106,12 @@
        ],
        "player": "4",
        "type": "cut"
-      },
+      }
+     ],
+     "note": ""
+    },
+    {
+     "actions": [
       {
        "path": [
         [
@@ -2196,16 +2228,24 @@
          5.5
         ],
         [
-         33,
-         9
+         35.5,
+         4.8
         ],
         [
-         34.5,
-         14
+         39,
+         6
         ],
         [
-         36.5,
-         20
+         40.8,
+         9.5
+        ],
+        [
+         40.3,
+         15
+        ],
+        [
+         38.5,
+         20.5
         ],
         [
          37.5,
@@ -2214,7 +2254,12 @@
        ],
        "player": "3",
        "type": "cut"
-      },
+      }
+     ],
+     "note": ""
+    },
+    {
+     "actions": [
       {
        "path": [
         [
@@ -2331,16 +2376,24 @@
          5.5
         ],
         [
-         17,
-         9
+         14.5,
+         4.8
         ],
         [
-         15.5,
-         14
+         11,
+         6
         ],
         [
-         13.5,
-         20
+         9.200000000000003,
+         9.5
+        ],
+        [
+         9.700000000000003,
+         15
+        ],
+        [
+         11.5,
+         20.5
         ],
         [
          12.5,
@@ -2349,7 +2402,12 @@
        ],
        "player": "1",
        "type": "cut"
-      },
+      }
+     ],
+     "note": ""
+    },
+    {
+     "actions": [
       {
        "path": [
         [
@@ -2466,16 +2524,24 @@
          5.5
         ],
         [
-         33,
-         9
+         35.5,
+         4.8
         ],
         [
-         34.5,
-         14
+         39,
+         6
         ],
         [
-         36.5,
-         20
+         40.8,
+         9.5
+        ],
+        [
+         40.3,
+         15
+        ],
+        [
+         38.5,
+         20.5
         ],
         [
          37.5,
@@ -2484,7 +2550,12 @@
        ],
        "player": "2",
        "type": "cut"
-      },
+      }
+     ],
+     "note": ""
+    },
+    {
+     "actions": [
       {
        "path": [
         [
@@ -2601,16 +2672,24 @@
          5.5
         ],
         [
-         17,
-         9
+         14.5,
+         4.8
         ],
         [
-         15.5,
-         14
+         11,
+         6
         ],
         [
-         13.5,
-         20
+         9.200000000000003,
+         9.5
+        ],
+        [
+         9.700000000000003,
+         15
+        ],
+        [
+         11.5,
+         20.5
         ],
         [
          12.5,
@@ -2619,7 +2698,12 @@
        ],
        "player": "5",
        "type": "cut"
-      },
+      }
+     ],
+     "note": ""
+    },
+    {
+     "actions": [
       {
        "path": [
         [
@@ -2642,7 +2726,7 @@
      "note": ""
     }
    ],
-   "updatedAt": "2026-12-04T14:34:11.762Z"
+   "updatedAt": "2026-12-04T14:36:36.900Z"
   }
  ]
 }
